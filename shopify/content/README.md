@@ -315,3 +315,17 @@ international shipping is offered, and whether subscriptions are offered (if not
 those sections should be deleted rather than left in). Its p.21 note asks for a
 Virginia-licensed attorney to review the warranty disclaimer, the $100 liability
 cap, the coaching language and the allergen scope before publication.
+
+## Finals Coaching Cards — prepared December 2026
+
+Two separate page sources match the existing unlisted QR guide format:
+
+| Page title | Stable planned handle | State |
+|---|---|---|
+| You Matter | `guide-finals-you-matter` | Placeholder prepared; Shopify publication pending |
+| How to Study | `guide-finals-how-to-study` | Placeholder prepared; Shopify publication pending |
+
+Each has a labeled coming-soon panel until its video URL is supplied. Publish
+for QR access without adding navigation links. Record the returned page IDs
+after creation; freeze the handles before printing the cards. The combined
+`guide-finals-coaching-cards` draft was replaced before publication.

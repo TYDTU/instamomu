@@ -17,6 +17,8 @@ kept here, and the store copy is created from it.
 | `guide-homesick-video.html` | `guide-homesick-video` | **Unlisted.** Video embedded Sep 2026. |
 | `guide-find-your-logical-family.html` | `guide-find-your-logical-family` | **Unlisted.** Video embedded Sep 2026. |
 | `guide-building-a-comfy-college-life.html` | `guide-building-a-comfy-college-life` | **Unlisted.** Video embedded Sep 2026. |
+| `guide-finals-you-matter.html` | `guide-finals-you-matter` | **Unlisted.** Video embedded Dec 2026. |
+| `guide-finals-how-to-study.html` | `guide-finals-how-to-study` | **Unlisted.** Video embedded Dec 2026. |
 | `sweepstakes-official-rules.html` | — | **Shelved.** Page deleted Aug 2026 — see below. |
 | `sweepstakes-entry-form.html` | — | **Shelved.** Page deleted Aug 2026 — see below. |
 
@@ -64,6 +66,8 @@ should never be.
 | `guide-homesick-video` | `gid://shopify/Page/129328447588` | video `g4B2GmaudSg` |
 | `guide-find-your-logical-family` | `gid://shopify/Page/129328578660` | video `h02HSZN7CiM` |
 | `guide-building-a-comfy-college-life` | `gid://shopify/Page/129328906340` | video `qccOwkqIqz0` |
+| `guide-finals-you-matter` | `gid://shopify/Page/169181642852` | video `U0LklGvUBsM` |
+| `guide-finals-how-to-study` | `gid://shopify/Page/169181708388` | video `z66LN0DOcio` |
 
 Both PDFs are real AcroForms (52 and 127 text fields respectively), which is why
 the pages say "fillable" — check that before writing the same claim about a new
@@ -94,6 +98,8 @@ is a library and holds several. As of Aug 2026 both have their first video in:
 | `guide-homesick-video` | What To Do When You Are Homesick | `g4B2GmaudSg` |
 | `guide-find-your-logical-family` | Find Your Logical Family | `h02HSZN7CiM` |
 | `guide-building-a-comfy-college-life` | Building a Comfy College Life | `qccOwkqIqz0` |
+| `guide-finals-you-matter` | You Matter (Finals Box self care) | `U0LklGvUBsM` |
+| `guide-finals-how-to-study` | How to Study (Finals Box studying) | `z66LN0DOcio` |
 
 All embeds go through `youtube-nocookie.com`, carry a real `title`, and are
 `loading="lazy"` — see the `SWAP ME` section below for why each of those matters.
@@ -315,3 +321,16 @@ international shipping is offered, and whether subscriptions are offered (if not
 those sections should be deleted rather than left in). Its p.21 note asks for a
 Virginia-licensed attorney to review the warranty disclaimer, the $100 liability
 cap, the coaching language and the allergen scope before publication.
+
+## Finals Coaching Cards — videos embedded December 2026
+
+Two separate page sources match the existing unlisted QR guide format:
+
+| Page title | Handle | State |
+|---|---|---|
+| You Matter | `guide-finals-you-matter` | Video `U0LklGvUBsM` embedded; `gid://shopify/Page/169181642852` |
+| How to Study | `guide-finals-how-to-study` | Video `z66LN0DOcio` embedded; `gid://shopify/Page/169181708388` |
+
+Both are published for QR access without navigation links. Preserve these
+handles when printing the cards. The combined
+`guide-finals-coaching-cards` draft was replaced before publication.
